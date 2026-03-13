@@ -1,0 +1,23 @@
+export const FETCH_PATIENTS = 'FETCH_PATIENTS';
+export const SET_PATIENTS = 'SET_PATIENTS';
+export const NEXT_PAGE = 'NEXT_PAGE';
+export const PREVIOUS_PAGE = 'PREVIOUS_PAGE';
+export const SUBMIT_PATIENT_FORM = 'SUBMIT_PATIENT_FORM';
+export const QUEUE_PATIENT_FORM = 'QUEUE_PATIENT_FORM';
+export const PROCESS_OFFLINE_QUEUE = 'PROCESS_OFFLINE_QUEUE';
+export const FETCH_PATIENT_DETAILS = 'FETCH_PATIENT_DETAILS';
+export const SET_PATIENT_DETAILS = 'SET_PATIENT_DETAILS';
+export const SET_LOADING = 'SET_LOADING';
+export const SET_ERROR = 'SET_ERROR';
+
+export const fetchPatients = () => ({ type: FETCH_PATIENTS });
+export const setPatients = (patients) => ({ type: SET_PATIENTS, payload: patients });
+export const nextPage = () => ({ type: NEXT_PAGE });
+export const previousPage = () => ({ type: PREVIOUS_PAGE });
+export const submitPatientForm = (patient) => ({ type: SUBMIT_PATIENT_FORM, payload: patient });
+export const queuePatientForm = (patient) => ({ type: QUEUE_PATIENT_FORM, payload: patient });
+export const processOfflineQueue = () => ({ type: PROCESS_OFFLINE_QUEUE });
+export const fetchPatientDetails = (patientId) => ({ type: FETCH_PATIENT_DETAILS, payload: patientId });
+export const setPatientDetails = (details) => ({ type: SET_PATIENT_DETAILS, payload: details });
+export const setLoading = (isLoading) => ({ type: SET_LOADING, payload: isLoading });
+export const setError = (error) => ({ type: SET_ERROR, payload: error });
